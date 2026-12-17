@@ -46,7 +46,7 @@ export const portfolioData = {
     title: "Hi all, I'm Zain ul Abideen",
     subTitle:
       "Final year Software Engineering student at Superior University with strong problem-solving skills and hands-on experience building responsive web applications with React.js, Next.js, and Tailwind CSS, backed by Python data analysis and a goal to build AI-integrated full stack systems.",
-    avatarUrl: "/zain-profile.jpg",
+    avatarUrl: "/portfolio/zain-profile.jpg",
   },
 
   contactInfo: {
@@ -140,7 +140,7 @@ export const portfolioData = {
       badge: "BootCamp",
       summary:
         "Certificate of Participation awarded for successfully completing the Artificial Intelligence & Machine Learning BootCamp held at Superior University Gold Campus, Lahore.",
-      imageUrl: "/certificates/cert-ai-ml-bootcamp.jpg",
+      imageUrl: "/portfolio/certificates/cert-ai-ml-bootcamp.jpg",
     },
     {
       id: "programming-guru-3",
@@ -150,7 +150,7 @@ export const portfolioData = {
       badge: "Competition",
       summary:
         "Certificate of Achievement for participating in the Intra-University Programming Competition Superior Programming Guru 3.0, organized by the Faculty of CSIT and Superior IEEE Society-CS Chapter.",
-      imageUrl: "/certificates/cert-programming-guru.jpg",
+      imageUrl: "/portfolio/certificates/cert-programming-guru.jpg",
     },
     {
       id: "sql-sololearn",
@@ -161,7 +161,7 @@ export const portfolioData = {
       credentialId: "CC-V81PGIP7",
       summary:
         "Course Certificate issued by Sololearn for demonstrating theoretical and practical understanding of SQL queries and relational database fundamentals.",
-      imageUrl: "/certificates/cert-sql-sololearn.jpg",
+      imageUrl: "/portfolio/certificates/cert-sql-sololearn.jpg",
     },
     {
       id: "sql-appreciation",
@@ -171,7 +171,7 @@ export const portfolioData = {
       badge: "Appreciation",
       summary:
         "Certificate of Appreciation awarded at Superior University in May 2025 for demonstrating theoretical and practical understanding of Introduction to SQL.",
-      imageUrl: "/certificates/cert-sql-appreciation.jpg",
+      imageUrl: "/portfolio/certificates/cert-sql-appreciation.jpg",
     },
     {
       id: "maker-festival-2023",
@@ -181,7 +181,7 @@ export const portfolioData = {
       badge: "Judge · Appreciation",
       summary:
         "Certificate of Appreciation awarded at Superior University, Lahore for serving as Judge of the Tech Fest Competition during the Superior Maker Festival (Sustainable Solutions).",
-      imageUrl: "/certificates/cert-maker-festival.jpg",
+      imageUrl: "/portfolio/certificates/cert-maker-festival.jpg",
     },
   ] as CertificationEntry[],
 
